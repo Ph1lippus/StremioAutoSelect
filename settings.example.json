@@ -1,0 +1,6 @@
+{
+  "AllowedProviders": [],
+  "TimeoutSeconds": 45,
+  "ResultsSettleSeconds": 3,
+  "PollIntervalMilliseconds": 500
+}
